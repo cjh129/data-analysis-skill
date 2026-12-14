@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data Analysis"
+  short_description: "分析结构化数据，检查质量并输出可复现、可行动的结论与建议"
+  default_prompt: "使用 $data-analysis 分析这份数据并给出可验证的结论。"
