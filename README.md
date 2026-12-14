@@ -16,7 +16,7 @@
 
 ```powershell
 Set-Location "$env:USERPROFILE\.codex\skills"
-git clone <repository-url> data-analysis
+git clone https://github.com/cjh129/data-analysis-skill.git data-analysis
 ```
 
 也可以在 Codex 中通过 `$data-analysis` 显式调用。
